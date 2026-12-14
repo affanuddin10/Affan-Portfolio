@@ -4,9 +4,9 @@ Files:
 - index.html
 - style.css
 - script.js
-- images/gaming.jpg
-- images/development.png
-- images/lifestyle.webp
+- gaming.jpg
+- development.png
+- lifestyle.webp
 
 How to run:
 1. Extract the ZIP.
